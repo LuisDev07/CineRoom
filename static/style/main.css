@@ -1,0 +1,388 @@
+.swiper {
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.slide-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.2);
+
+}
+
+
+.slide-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    height: 70%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.slide-content h2 {
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    text-align: left;
+    color: azure;
+  
+}
+
+.slide-content p {
+    font-size: clamp(1rem, 2vw, 1.1rem);
+    text-align: center;
+    color: #c0c0c0;
+}
+
+/* Botones siempre abajo */
+.slide-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.btn {
+    width: 100%;
+    max-width: 150px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    text-decoration: none;
+    font-weight: bold;
+    background: #0F90C2;
+    color: #DBDBDB;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0B7098;
+    color: #000;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #fff;
+}
+
+.btn-outline:hover {
+    background: #c0c0c0;
+    color: #000;
+}
+
+
+.importante-contenedor,
+.Tecnologia ,
+.Accion,
+.Comedia,
+.Ciencia-Ficcion{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 10px;
+    text-align: center;
+
+}
+
+.importante-contenedor h2 i {
+    color: yellow;
+    margin-right: 5px;
+}
+
+.importante-contenedor h2,
+.Tecnologia h2,
+.Accion h2,
+.Comedia h2,
+.Ciencia-Ficcion h2 {
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    color: white;
+    width: 100%;
+    text-align: left;
+}
+
+.contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    gap: 5px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  text-align: center;
+}
+
+
+
+
+
+
+.descripcion {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    padding: 20px 0;
+    margin-bottom: 50px;
+  
+}
+
+.tarjet-descripcion {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 25px;
+}
+
+.descripcion h3 {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: #c0c0c0;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.descripcion p {
+    font-size: clamp(0.9rem, 1vw, 1rem);
+    color: #c0c0c0;
+    width: 100%;
+    text-align: left;
+}
+
+.navegadores {
+    flex: 1;
+    height: 250px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+
+
+.tarjeta-navegador {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    width: 100%;
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.tarjeta-navegador .logo {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.tarjeta-navegador h4 {
+    margin: 5px 0;
+    font-size: clamp(0.9rem, 1.3vw, 1rem);
+}
+
+.tarjeta-navegador p {
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+    margin-bottom: 10px;
+}
+
+.btn-enlace {
+    font-size: clamp(0.5rem, 1vw, 1rem);
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #0B7098;
+    color: #c0c0c0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-enlace:hover {
+    background-color: #0F90C2;
+}
+
+.small-text {
+    font-size: clamp(0.7rem, 1.1vw, 1rem);
+    color: white;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.peliculas-contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pelicula-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pelicula-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.pelicula-img {
+    width: 50%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.pelicula-titulo {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.pelicula-desc {
+    font-size: 0.9rem;
+    color: #c0c0c0;
+    margin-bottom: 10px;
+}
+
+.pelicula-links {
+    width: 100%;
+}
+
+.btn-trailer {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #8a0707;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.btn-trailer:hover {
+    background-color: #c20f0f;
+}
+
+.enlaces-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.enlace-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.enlace-item a {
+    color: white;
+    text-decoration: none;
+    font-size: clamp(0.9rem, 1vw, 1rem);
+    margin-bottom: 10px;
+}
+
+.enlace-item a:hover {
+    text-decoration: underline;
+    color: skyblue;
+}
+
+.enlace-item button {
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    background-color: #0B7098;
+    color: #fff;
+}
+
+.enlace-item button:hover {
+    background-color: #0F90C2;
+}
+
+
+
+
+
+
+
+
+
+/* Responsivo */
+@media (max-width:768px) {
+    .slide-content {
+        padding: 15px 5px;
+        width: 100%;
+        height: 80%;
+    }
+
+    .slide-content h2 {
+        text-align: center;
+        margin-top: 25px;
+    }
+
+    .slide-buttons {
+        align-items: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .descripcion,
+    .navegadores {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+
+    .pelicula-card {
+        width: 90%;
+    }
+}

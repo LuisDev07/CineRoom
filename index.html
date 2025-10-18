@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="static/style/base.css">
+    <link rel="stylesheet" href="static/style/main.css">
+    <link rel="stylesheet" href="static/style/animaciones.css">
+    <link rel="shortcut icon" href="static/img/CineRoom.ico" type="image/x-icon">
+    <title>CineRoom</title>
+    <script src="static/js/index.js" defer></script>
+</head>
+
+<body>
+    <div class="body-contem">
+
+        <header>
+
+            <div class="header-contem">
+                <h1 class="title">
+                    <i class="fas fa-video"></i> CineRoom
+                </h1>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <nav class="nav-menu" id="nav-menu">
+                    <ul>
+                        <nav class="main-nav">
+                            <ul>
+                                <li>
+                                    <a class="nav-a" href="#Tecnologia">
+                                        <i class="fas fa-star"></i> Tecnologia
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-a" href="#Accion">
+                                        <i class="fas fa-star"></i> Accion
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-a" href="#Comedia">
+                                        <i class="fas fa-star"></i> Comedia
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-a" href="#Ciencia-Ficcion">
+                                        <i class="fas fa-star"></i> Ciencia Ficcion
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </ul>
+                    <a href="#Important" id="Important-link"><i class="fas fa-exclamation-triangle"></i> importante</a>
+                </nav>
+
+                <a href="#Important" class="importante">
+                    <i class="fas fa-exclamation-triangle"></i> importante
+                </a>
+
+                <div class="overlay" id="overlay"></div>
+            </div>
+        </header>
+
+
+        <!-- Carrusel táctil -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <img src="https://m.media-amazon.com/images/S/pv-target-images/af5be1c8e857f68044dd0f60fdefdf6df9de2a78ca60d3c1725d767dc4042788.jpg"
+                        alt="Película 1" class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Ningun Sistema es seguro</h2>
+                        <p>Benjamín, un genio de las computadoras, es invitado a unirse a un grupo de hackers que busca
+                            atención global.</p>
+                        <div class="slide-buttons">
+                            <a href="#Tecnologia" class="btn">Ver Película</a>
+                            <a href="https://www.youtube.com/watch?v=zmerEY1IIbY&t" target="_blank"
+                                class="btn btn-outline">Ver Trailer</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="swiper-slide">
+                    <img src="https://flixchatter.net/wp-content/uploads/2024/05/beekeepermovie-poster.jpg"
+                        alt="Película 1" class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Beekeeper: sentencia de muerte</h2>
+                        <p>La brutal campaña de venganza de un hombre adquiere dimensiones nacionales cuando se descubre
+                            que es un antiguo agente de una poderosa organización clandestina conocida como "Los
+                            apicultores".</p>
+                        <div class="slide-buttons">
+                            <a href="#Accion" class="btn">Ver Película</a>
+                            <a href="https://www.youtube.com/watch?v=J2pWkhP3ou0" target="_blank"
+                                class="btn btn-outline">Ver Trailer</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="https://www.celebstoner.com/assets/images/pages/2013/june2023/Medellin.jpg"
+                        alt="Película 1" class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Un secuestro en Medellín</h2>
+                        <p>El cartel de Medellín secuestra a Brahim, un joven youtuber francés. Su hermano, Reda, reúne
+                            un equipo de absolutos inútiles para ir a rescatarlo a Colombia. El plan empeora todavía más
+                            cuando ellos secuestran al hijo del jefe del cartel</p>
+                        <div class="slide-buttons">
+                            <a href="#Comedia" class="btn">Ver Película</a>
+                            <a href="https://www.youtube.com/watch?v=gEPU6HB_AEU" target="_blank"
+                                class="btn btn-outline">Ver Trailer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://letraslibres.com/wp-content/uploads/2016/05/battleship.jpg" alt="Película 1"
+                        class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Battleship: Batalla naval</h2>
+                        <p>Una flota de barcos se ve obligada a luchar con una armada de orígenes desconocidos para
+                            descubrir y frustrar sus objetivos destructivos.</p>
+                        <div class="slide-buttons">
+                            <a href="#Ciencia-Ficcion" class="btn">Ver Película</a>
+                            <a href="https://www.youtube.com/watch?v=hYfkDS9B_ag" target="_blank"
+                                class="btn btn-outline">Ver Trailer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div id="toast" class="toast">Enlace copiado!</div>
+        <button id="scrollToTop"><i class="fas fa-chevron-up"></i> </button>
+
+        <main>
+            <div class="main-contem">
+
+
+                <section class="importante-contenedor" id="Important">
+                    <h2 class="slide-left">
+                        <i class="fas fa-exclamation-circle"></i> Importante
+                    </h2>
+
+                    <div class="contenido">
+                        <div class="descripcion slide-top">
+                            <div class="tarjet-descripcion">
+
+                                <h3>
+                                    <i class="fas fa-arrow-right"></i> Información bajo tu propio riesgo
+                                </h3>
+
+                                <p>
+                                    Esta página solo proporciona información general sobre películas y series.
+                                    Los enlaces que se muestran son para tu conveniencia, pero no podemos garantizar que
+                                    sean
+                                    completamente seguros o libres de anuncios o software no deseado.
+                                </p>
+                                <p>
+                                    Se recomienda utilizar navegadores y herramientas de seguridad confiables si decides
+                                    acceder
+                                    a estos enlaces.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="navegadores">
+                            <div class="tarjeta-navegador slide-bottom ">
+                                <img src="https://brave.com/static-assets/images/brave-logo-sans-text.svg"
+                                    alt="Brave Logo" class="logo animate-center" style="width: 17px;">
+                                <h4>Brave</h4>
+                                <p>Disponible en: PC, Móvil</p>
+                                <a href="https://brave.com/" target="_blank" rel="noopener noreferrer"
+                                    class="btn-enlace">Website</a>
+                            </div>
+
+                            <div class="tarjeta-navegador slide-bottom ">
+                                <img src="https://mullvad.net/_app/immutable/assets/logo.Ba5MUFAA.svg"
+                                    alt="Mullvad Logo" class="logo animate-center">
+                                <h4>Mullvad</h4>
+                                <p>Disponible en: PC</p>
+                                <a href="https://mullvad.net/en/browser" target="_blank" rel="noopener noreferrer"
+                                    class="btn-enlace">Website</a>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <p class="small-text">
+                        Al usar los enlaces, aceptas que lo haces bajo tu propio riesgo.
+                    </p>
+                </section>
+
+
+                <section class="Tecnologia" id="Tecnologia">
+                    <h2 class="slide-left"> <i class="fas fa-star"></i> Tecnologia</h2>
+                    <div class="peliculas-contenedor">
+
+                        <div class="pelicula-card animate-center">
+                            <img src="https://cineplex.com.co/wp-content/uploads/2020/10/hackers-ningun-sistema-es-seguro-pelicula-poster.jpg"
+                                alt="Pelicula 1" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Ningun Sistema es seguro</h4>
+
+                            <div class="pelicula-links">
+                                <!-- Trailer -->
+                                <a href="https://www.youtube.com/watch?v=zmerEY1IIbY&t=26s" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <!-- Lista de enlaces -->
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/284427/hackers-ningun-sistema-es-seguro"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/284427/hackers-ningun-sistema-es-seguro')">Copiar</button>
+                                    </div>
+
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/who-am-i-ningun-sistema-es-seguro"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/who-am-i-ningun-sistema-es-seguro')">Copiar</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--Movie 2-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://i.redd.it/z2qq38nr25rc1.jpeg" alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Upgrade</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=GWkDKAgvEpE" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/500664/upgrade-maquina-asesina"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/500664/upgrade-maquina-asesina')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/upgrade-maquina-asesina-2018"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('ttps://la.movie/peliculas/upgrade-maquina-asesina-2018')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/upgrade-ilimitado"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/upgrade-ilimitado')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/upgrade-maquina-asesina/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/upgrade-maquina-asesina/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!--Movie 3-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/I/81u4RkW6R5L._UF894,1000_QL80_.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Sin Rastros</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=oIqnESZW0qc" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/8090/sin-rastros"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/8090/sin-rastros')">Copiar</button>
+                                    </div>
+
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/rastro-oculto"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/rastro-oculto')">Copiar</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                </section>
+
+
+
+                <section class="Accion" id="Accion">
+                    <h2 class="slide-left"><i class="fas fa-star"></i> Accion</h2>
+                    <div class="peliculas-contenedor">
+
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNGEwYWU2NmQtNjU5NS00ZjkzLWE2ZTYtYzgzMjEzOGJhYWQwXkEyXkFqcGc@._V1_.jpg"
+                                alt="Pelicula 1" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Beekeeper: sentencia de muerte</h4>
+
+                            <div class="pelicula-links">
+                                <!-- Trailer -->
+                                <a href="https://www.youtube.com/watch?v=J2pWkhP3ou0" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <!-- Lista de enlaces -->
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/866398/sentencia-de-muerte"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/866398/sentencia-de-muerte')">Copiar</button>
+                                    </div>
+
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/beekeeper-el-protector"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/beekeeper-el-protector')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/beekeeper-sentencia-de-muerte-2024"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/beekeeper-sentencia-de-muerte-2024')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/beekeeper-sentencia-de-muerte/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/beekeeper-sentencia-de-muerte/')">Copiar</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--Movie 2-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMjA0NTgwOTk5Ml5BMl5BanBnXkFtZTcwMjE3NDc5OQ@@._V1_FMjpg_UX1000_.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">El sobreviviente</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=4OcXtpLjvVY" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/193756/el-sobreviviente"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/193756/el-sobreviviente')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/el-sobreviviente-2013"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/el-sobreviviente-2013')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/el-unico-superviviente"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/el-unico-superviviente')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/el-sobreviviente/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/el-sobreviviente/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!--Movie 3-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/I/81h-6wwC0EL._UF894,1000_QL80_.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Tren bala</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=C1rWd1iQfd0" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/718930/tren-bala"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/718930/tren-bala')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/tren-bala-2022" target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/tren-bala-2022')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/bullet-train"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/bullet-train')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/tren-bala-online-gratis-en-cinecalidad/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/tren-bala-online-gratis-en-cinecalidad/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+                </section>
+
+
+
+                <section class="Comedia" id="Comedia">
+                    <h2 class="slide-left"><i class="fas fa-star"></i> Comedia</h2>
+                    <div class="peliculas-contenedor">
+
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BOGY3NjJhYzUtN2RmMC00NGRhLTk2MWMtYWUzNDYxMmYxNWNiXkEyXkFqcGc@._V1_.jpg"
+                                alt="Pelicula 1" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Un secuestro en Medellín</h4>
+
+                            <div class="pelicula-links">
+                                <!-- Trailer -->
+                                <a href="https://www.youtube.com/watch?v=gEPU6HB_AEU" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <!-- Lista de enlaces -->
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/961718/medellin"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/961718/medellin')">Copiar</button>
+                                    </div>
+
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/medellin"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/medellin')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/medellin-2023" target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/medellin-2023')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/medellin-online-gratis-en-cinecalidad/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/medellin-online-gratis-en-cinecalidad/')">Copiar</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--Movie 2-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/S/pv-target-images/23c8994d82dbe217e4227ced276e73b927aab4a5549723ce130d8defb081c7da.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">¿Quién *&$%! son los Miller?</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=Rlds0NL2ZXw" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/138832/quien-anddollarpercent-son-los-miller"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/138832/quien-anddollarpercent-son-los-miller')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/quien-son-los-miller-2013"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/quien-son-los-miller-2013')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/somos-los-miller"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/somos-los-miller')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/quien-son-los-miller-online-gratis-en-cinecalidad-2/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/quien-son-los-miller-online-gratis-en-cinecalidad-2/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!--Movie 3-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNmFhNTZmYjctMjBjNi00OGQzLWI5MDItZGQ5YzBiYzdiYmQ4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Buenos vecinos</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=R6p6OSwVmHs" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/195589/buenos-vecinos"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/195589/buenos-vecinos')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/buenos-vecinos-2014"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/buenos-vecinos-2014')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/malditos-vecinos"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/malditos-vecinos')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/buenos-vecinos/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/buenos-vecinos/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+                </section>
+
+
+
+
+                <section class="Ciencia-Ficcion" id="Ciencia-Ficcion">
+                    <h2 class="slide-left"><i class="fas fa-star"></i> Ciencia Ficcion</h2>
+                    <div class="peliculas-contenedor">
+
+                        <div class="pelicula-card animate-center">
+                            <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8777089_p_v13_aq.jpg"
+                                alt="Pelicula 1" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Battleship: Batalla naval</h4>
+
+                            <div class="pelicula-links">
+                                <!-- Trailer -->
+                                <a href="https://www.youtube.com/watch?v=hYfkDS9B_ag" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <!-- Lista de enlaces -->
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/44833/battleship-batalla-naval"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/44833/battleship-batalla-naval')">Copiar</button>
+                                    </div>
+
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/battleship"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/battleship')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/battleship-batalla-naval-2012"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/battleship-batalla-naval-2012')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/battleship-batalla-naval/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/battleship-batalla-naval/')">Copiar</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--Movie 2-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Interestelar</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=5mAbnQQiPD8" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/157336/interestelar"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/157336/interestelar')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/interestelar-2014"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/interestelar-2014')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/interstellar"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/interstellar')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/interestelar/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/interestelar/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!--Movie 3-->
+                        <div class="pelicula-card animate-center">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg"
+                                alt="Pelicula 2" class="pelicula-img">
+                            <h4 class="pelicula-titulo">Blade Runner 2049</h4>
+                            <div class="pelicula-links">
+                                <a href="https://www.youtube.com/watch?v=PkqHVGFAhbU" target="_blank"
+                                    class="btn-trailer"><i class="fas fa-film"></i> Ver Trailer</a>
+
+                                 <div class="enlaces-lista">
+                                    <div class="enlace-item">
+                                        <a href="https://www.cuevana.is/pelicula/335984/blade-runner-2049"
+                                            target="_blank">Cuevana</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cuevana.is/pelicula/335984/blade-runner-2049')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://la.movie/peliculas/blade-runner-2049-2017"
+                                            target="_blank">La.movie</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://la.movie/peliculas/blade-runner-2049-2017')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://ww3.pelisplus.to/pelicula/blade-runner-2049"
+                                            target="_blank">PelisPlus</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://ww3.pelisplus.to/pelicula/blade-runner-2049')">Copiar</button>
+                                    </div>
+                                    <div class="enlace-item">
+                                        <a href="https://www.cinecalidad.ec/ver-pelicula/blade-runner-2049/"
+                                            target="_blank">Cinecalidad</a>
+                                        <button
+                                            onclick="copiarAlPortapapeles('https://www.cinecalidad.ec/ver-pelicula/blade-runner-2049/')">Copiar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+                </section>
+
+
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-overlay">
+                <div class="footer-contem">
+                    <div class="footer-column">
+                        <h3>Acerca de</h3>
+                        <p>Mi web de películas favoritas, reseñas y trailers.</p>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Enlaces</h3>
+                        <ul>
+                            <li><a href="#Tecnologia"> <i class="fas fa-star"></i> Tecnologia</a></li>
+                            <li><a href="#Accion"> <i class="fas fa-star"></i> Accion</a></li>
+                            <li><a href="#Comedia"> <i class="fas fa-star"></i> Comedia</a></li>
+                            <li><a href="#Ciencia-Ficcion"><i class="fas fa-star"></i> Ciencia Ficcion</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 CineRoom. Todos los derechos reservados.</p>
+                    <p>Logos y otros elementos de la web pertenecen a sus respectivos propietarios.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+
+        const swiper = new Swiper(".mySwiper", {
+            loop: true,
+            grabCursor: true,
+            pagination: { el: ".swiper-pagination" },
+            autoplay: { delay: 3000 },
+
+        });
+    </script>
+</body>
+
+</html>
